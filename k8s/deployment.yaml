@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sf-sync-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: sf-sync-service
+  template:
+    metadata:
+      labels:
+        app: sf-sync-service
+    spec:
+      containers:
+      - name: sf-sync-service
+        image: sf-sync-service:latest
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 3000
