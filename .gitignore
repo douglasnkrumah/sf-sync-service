@@ -1,0 +1,18 @@
+# Node dependencies
+node_modules/
+
+# Environment variable files (contain secrets)
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
